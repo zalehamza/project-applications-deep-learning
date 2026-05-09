@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Data
+data/export/
+data/raw/
+data/processed/
+
+# Models and checkpoints
+models/checkpoints/*.pth
+models/checkpoints/*.onnx
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Results and figures
+results/figures/*.png
+results/metrics/*.json
+pdf_content.txt
+read_pdf.py
+analyze_dataset.py
